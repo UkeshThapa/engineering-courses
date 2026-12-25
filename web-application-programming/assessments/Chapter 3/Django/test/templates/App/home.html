@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ page_title }}</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .course-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .active { border-left: 5px solid green; }
+        .inactive { border-left: 5px solid red; background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome, {{ student_name }}</h1>
+    <hr>
+
+    <h2>Available Courses</h2>
+
+    {% for course in courses %}
+        <div class="course-card {% if course.is_active %}active{% else %}inactive{% endif %}">
+            
+            <h3>{{ course.title }}</h3>
+            <p>Price: ${{ course.price }}</p>
+            
+            {% if course.is_active %}
+                <button>Enroll Now</button>
+            {% else %}
+                <span style="color:red;">Currently Unavailable</span>
+            {% endif %}
+            
+        </div>
+    {% empty %}
+        <p>No courses found.</p>
+    {% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+
+/* class */
+.text--color{
+    color: red;
+}
+
+
+/* id */
+#text-test--color{
+    color: rgb(255, 0, 208);
+}
+
+
+

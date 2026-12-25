@@ -1,0 +1,12 @@
+*{
+    background-color: aliceblue;
+    font-weight: bold;
+}
+
+.text--color{
+    color: rgb(68, 255, 0);
+}
+#text-test--color
+{
+    color: aqua;
+}

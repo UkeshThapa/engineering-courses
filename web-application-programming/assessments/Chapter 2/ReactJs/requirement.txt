@@ -1,0 +1,11 @@
+download npm
+npm create vite@latest my-project
+
+
+start projects
+1. Clear all unnecessary files
+2. Create components
+3. use of fragments
+
+phase 2
+1. useState --> simple counter

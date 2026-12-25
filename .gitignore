@@ -1,0 +1,19 @@
+.DS_Store
+~$*
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+.uv-cache/
+node_modules/
+*.sqlite3
+*.log
+.env
+
+# Local textbooks and personal academic records
+/large-language-models/books/
+/artificial-intelligence/bei/reference_book/
+/artificial-intelligence/bei/projects/Self_Evaluation*
+/artificial-intelligence/bei/projects/new.ipynb
+/web-application-programming/assessments/Chapter 2/test.csv

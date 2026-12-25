@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elastic Ball Collisions</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Elastic Ball Collisions</h1>
+    <p>Two equal-mass balls approach head-on. The arrows show their velocities.</p>
+    <canvas id="arena" width="800" height="440" role="img" aria-label="Simulation arena showing ball positions and velocities"></canvas>
+    <div class="toolbar" aria-label="Simulation controls">
+      <button id="play" type="button">Play</button>
+      <button id="pause" type="button" disabled>Pause</button>
+      <button id="step" type="button">Step</button>
+      <button id="reset" type="button">Reset</button>
+      <output id="time" aria-label="Simulation time">0.00 s</output>
+    </div>
+    <p id="collision" role="status">No collisions yet.</p>
+  </main>
+</body>
+</html>

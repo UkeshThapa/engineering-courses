@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+  /* flex-direction: row-reverse; */
+  /* flex-direction: column-reverse; */
+  justify-content:space-between ;
+  /* justify-content: ; */
+  background-color: DodgerBlue;
+}
+
+.container div {
+  font-size: 24px;
+  padding: 20px;
+  border: 2px solid;
+  margin: 10px;
+  
+  background-color: #f1f1f1;
+}

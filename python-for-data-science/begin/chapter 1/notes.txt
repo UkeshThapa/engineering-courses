@@ -1,0 +1,3 @@
+Day 1: Fresh notes started.
+Topic: Python file handling
+Student note: नमस्ते from Lalitpur!

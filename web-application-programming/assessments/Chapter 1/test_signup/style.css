@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f6f8; /* Light blue-grey background */
+    color: #333;
+    line-height: 1.6;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.container{
+   border: solid;
+   padding: 20px;
+}
+.username{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+.password{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+button{
+    margin-left: 20px;
+    padding: 10px;
+}

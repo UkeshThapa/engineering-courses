@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal JS</title>
+</head>
+<body>
+    <script>
+
+        // let a = "5"
+        // console.log(typeof(a))
+
+
+        // console.log(typeof(Number(a)))
+        // console.log(typeof(Boolean(0)))
+        // if condition age
+        var age = "16"
+        if(age>=16){
+            console.log("Eligible")
+            console.log(typeof(age))
+        }
+        else{
+            console.log("Not Eligible")
+        }
+
+        // // take the input from the user use prompt
+
+        // let name = prompt("Enter you name")
+
+        // console.log(name)
+
+        // loop
+
+        for(let i = 0; i<10; i++){
+            
+            if(i == 5){
+                continue;
+            }
+            console.log(i)
+        }
+
+
+
+
+
+        // //JavaScript Local Variables
+        // function greet() {
+        //     var message = "Hello";   
+        //     console.log(`Local: ${message}`);
+        // }
+        // greet();
+        // console.log(`Global: ${message}`);
+
+
+
+        // //JavaScript Global Variables
+        // var message = "Hello";
+        // function greet() {
+        //     console.log(`Local: ${message}`);
+        // }
+        // greet();
+        // console.log(`Global: ${message}`);
+
+        // //JavaScript Block-Level Variables
+        function display_scopes() {
+            let message = "local";
+            if (true) {
+                let message = "block-level";
+                console.log(`inner scope: ${message}`);
+            }
+            console.log(`outer scope: ${message}`);
+        }
+        display_scopes();
+        ()=>{
+            
+        }
+        
+        // num_add(4)
+        // function num_add(num_value){
+        //     console.log(num_value)
+        // }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - The TechChronicle</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">&larr; Back to Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Create an Account</h1>
+        <p>Join our community of developers today.</p>
+
+        <form action="/register" method="POST">
+
+            <div>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="e.g. Jane Doe" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="pwd">Password:</label><br>
+                <input type="password" id="pwd" name="password" minlength="8" required>
+                <small>(Must be at least 8 characters)</small>
+            </div>
+            <br>
+
+            <div>
+                <label for="confirm_pwd">Confirm Password:</label><br>
+                <input type="password" id="confirm_pwd" name="confirm_password" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob">
+            </div>
+            <br>
+
+            <div>
+                <label for="role">I am a:</label><br>
+                <select id="role" name="role">
+                    <option value="student">Student</option>
+                    <option value="developer">Professional Developer</option>
+                    <option value="recruiter">Recruiter</option>
+                </select>
+            </div>
+            <br>
+
+            <div>
+                <p>Preferred Newsletter Frequency:</p>
+                <input type="radio" id="weekly" name="newsletter" value="weekly" checked>
+                <label for="weekly">Weekly Digest</label><br>
+
+                <input type="radio" id="monthly" name="newsletter" value="monthly">
+                <label for="monthly">Monthly Summary</label>
+            </div>
+            <br>
+
+            <div>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the <a href="#">Terms and Conditions</a></label>
+            </div>
+            <br>
+
+            <button type="submit">Create

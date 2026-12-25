@@ -1,0 +1,111 @@
+/* --- 1. Main Container --- */
+.user-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #1f2937; /* Dark Grey */
+  margin-bottom: 30px;
+}
+
+/* --- 2. The Card Grid (Responsive) --- */
+.card-grid {
+  display: grid;
+  /* Auto-fit creates as many columns as fit. Min width 280px */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* --- 3. Individual User Card --- */
+.user-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Soft Shadow */
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-card:hover {
+  transform: translateY(-5px); /* Lift up effect */
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  border-color: #3b82f6; /* Blue border on hover */
+}
+
+/* --- 4. Card Typography --- */
+.user-card h3 {
+  margin: 0;
+  color: #111827;
+  font-size: 1.25rem;
+}
+
+.role {
+  display: inline-block;
+  background-color: #dbeafe; /* Light Blue */
+  color: #1e40af; /* Dark Blue */
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.email, .website {
+  color: #4b5563; /* Grey text */
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* --- 5. Loading & Error States --- */
+.status-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+}
+
+.status-container.error {
+  color: #dc2626; /* Red */
+  background-color: #fef2f2;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #fecaca;
+  max-width: 500px;
+  margin: 50px auto;
+}
+
+.status-container button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* --- 6. The Spinner Animation --- */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3; /* Light grey background ring */
+  border-top: 5px solid #3b82f6; /* Blue spinning part */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+/* Keyframes define the rotation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
