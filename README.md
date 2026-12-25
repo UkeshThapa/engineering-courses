@@ -1,26 +1,62 @@
-# Engineering courses
+# Engineering Courses
 
-Use the subject links to browse a course or jump straight to a syllabus, lab notebook, or assessment.
+Teaching materials for engineering students at ACEM. Google Slides are the source of truth; use the live course folders for recently added material.
 
-| Subject | Start here | More material |
+| Course | Course files | Live lecture slides |
 | --- | --- | --- |
-| [Artificial intelligence](artificial-intelligence/) | [BCT micro-syllabus](artificial-intelligence/bct/BE_AI_BCT_Micro-syllabus_V2.0.docx) · [BEI micro-syllabus](artificial-intelligence/bei/BE_AI_BEI_Micro-syllabus_V2.0.pdf) | [Labs](artificial-intelligence/labs/) · [Projects](artificial-intelligence/bei/projects/) · [Earlier course](artificial-intelligence/archive/) |
-| [Web application programming](web-application-programming/) | [Syllabus](web-application-programming/syllabi/web_technology.pdf) · [Micro-syllabus](web-application-programming/syllabi/micro_web_technology.pdf) | [Worked examples](web-application-programming/examples/) · [Sample exam questions](web-application-programming/sample-questions/Sample%20question%20_%20Chapter%202.pdf) |
-| [Python for data science](python-for-data-science/) | [Chapter 1 notebook](python-for-data-science/begin/chapter%201/basic.ipynb) | [Practice script](python-for-data-science/begin/chapter%201/test.py) · [Environment example](python-for-data-science/environments%20in%20pythons/myprojects/) |
-| [Simulation and modeling](simulation-and-modeling/) | [Lab 1 notebook](simulation-and-modeling/lab%201/lab1.ipynb) | [Markov chain notebook](simulation-and-modeling/lab%201/markovchain.ipynb) |
-| [Reinforcement learning](reinforcement-learning/) | [Introductory notebook](reinforcement-learning/intro.ipynb) | |
-| [Large language models](large-language-models/) | [Reading list](large-language-models/README.md) | [NLP lab files](artificial-intelligence/bct/Lab/NLP/) |
+| Artificial Intelligence (BCT & BEI) | [Course](artificial-intelligence/) | [Google Drive](https://drive.google.com/drive/folders/1OgcoCMTeZnvjsNEywJur4DBnnI0ZOoYT) |
+| Web Application Programming | [Course](web-application-programming/) | [Google Drive](https://drive.google.com/drive/folders/1bOklTTesB0vxrv-aSKqD09mJv8_mMP2i) |
+| Python for Data Science | [Course](python-for-data-science/) | [Google Drive](https://drive.google.com/drive/folders/1t6TQUD-xHBCsp6AQRN8hxqWMcbhn663h) |
+| Simulation and Modeling | [Course](simulation-and-modeling/) | — |
+| Large Language Models | [Reading list](large-language-models/README.md) | — |
 
-## Artificial intelligence
+> Google Drive access is controlled by the course owner. Sign in with your ACEM account or request access if a file is restricted. The linked live folders show files as they are added, renamed or removed; the individual links below open the original presentations.
 
-| Looking for | Open |
+## Artificial Intelligence (BCT & BEI)
+
+Both programs use a common set of lecture slides.
+
+**Syllabus:** [BCT micro-syllabus](artificial-intelligence/bct/BE_AI_BCT_Micro-syllabus_V2.0.docx) · [BEI micro-syllabus](artificial-intelligence/bei/BE_AI_BEI_Micro-syllabus_V2.0.pdf)
+
+| Chapter | Topic | Lecture slides |
+| --- | --- | --- |
+| 1 | Introduction to AI | [Open slides](https://docs.google.com/presentation/d/1AHEAzehhmbLU77LVjfYbHvai4hjR6swH-XNeaoULU3c/edit?usp=drivesdk) |
+| 2 | Problem Solving and Search | [Open slides](https://docs.google.com/presentation/d/1qcQBpBIYu1fhP6RM708XhYzFIMza6kGRywfIE3LD0pM/edit?usp=drivesdk) |
+| 3 | Knowledge Representation and Probabilistic Reasoning | [Open slides](https://docs.google.com/presentation/d/1rSv1ttPDNYiHE-HMWMsrIkkuv10M08QeLbSgMasK9AE/edit?usp=drivesdk) |
+| 4 | Machine Learning Foundations | [Open slides](https://docs.google.com/presentation/d/1sTS7zC1XCtuxi8O5WZ_pGgpMENBrXH3ge0bEgCAnFsA/edit?usp=drivesdk) |
+| 5 | Neural Networks and Deep Learning | [Open slides](https://docs.google.com/presentation/d/12k2pE-5yiQEUzzCAielcCxIWhGhseD5DqKgPb3VmeFA/edit?usp=drivesdk) |
+| 6 | AI Applications | [Open slides](https://docs.google.com/presentation/d/1Bn5wNDFrf5nIYFmslaX-0H3lrPBfTT5xz_jat_vxzZY/edit?usp=drivesdk) |
+| 7 | Emerging Trends | [Open slides](https://docs.google.com/presentation/d/1UWTK-kXQT4RYrNYsUEwwHMZP_qJudsmHtJJPOb1Khoo/edit?usp=drivesdk) |
+
+[Open the live AI slides folder](https://drive.google.com/drive/folders/1OgcoCMTeZnvjsNEywJur4DBnnI0ZOoYT)
+
+## Web Application Programming
+
+**Syllabus:** [Syllabus](web-application-programming/syllabi/web_technology.pdf) · [Micro-syllabus](web-application-programming/syllabi/micro_web_technology.pdf)
+
+| Chapter | Topic | Lecture slides |
+| --- | --- | --- |
+| 1 | Web Technology | [Open slides](https://docs.google.com/presentation/d/1F4cwHC3Mz4ms0tE73v3tD1JrLpgS0DAoyzec5lkKJAY/edit?usp=drivesdk) |
+| 2 | JavaScript and Client-Side Programming | [Open slides](https://docs.google.com/presentation/d/1O8JwFnHgJ6gJUpvwOJDrsp0rRJHx-5tRd4bshaET9K0/edit?usp=drivesdk) |
+| 3 | Server-Side Web Programming | [Open slides](https://docs.google.com/presentation/d/1p_SwzosyDZAoD5R8OOjsKElW4JiA3rjkGuKm-zLznPQ/edit?usp=drivesdk) |
+| 4 | Web Services & APIs | [Open slides](https://docs.google.com/presentation/d/13t2MNmOV3qmZlBmow4jkWlIHQanDYyLdAIvs0hWGtd0/edit?usp=drivesdk) |
+| 5 | Web Application Security | [Open slides](https://docs.google.com/presentation/d/1Cbo0ky7rrSuDKJEe3S9R7_2qwUYQoEUjv-zc2O9sPIY/edit?usp=drivesdk) |
+| 6 | Web Application Deployment and Modern Trends | [Open slides](https://docs.google.com/presentation/d/10t5lptqOaAFZldBdTVkjn8Uv2IfpiJLfZUtRJ7XkoiU/edit?usp=drivesdk) |
+
+[Open the live web programming slides folder](https://drive.google.com/drive/folders/1bOklTTesB0vxrv-aSKqD09mJv8_mMP2i)
+
+[Worked examples](web-application-programming/examples/) · [Sample exam questions](web-application-programming/sample-questions/Sample%20question%20_%20Chapter%202.pdf)
+
+## Python for Data Science
+
+| Topic | Lecture slides |
 | --- | --- |
-| Lecture material | [BCT slides](artificial-intelligence/bct/slides/) · [BEI slides](artificial-intelligence/bei/slide/) · [BCT question paper](artificial-intelligence/bct/Artificial_Intelligence_Question.pdf) |
-| Neural network practice | [PyTorch lab 1](artificial-intelligence/bct/Lab/pytorch101_lab_1.ipynb) · [Backpropagation notebook](artificial-intelligence/labs/backpropagation.ipynb) · [PyTorch notebooks and scripts](artificial-intelligence/labs/pytorch/) |
-| Search and reasoning | [DFS and Dijkstra](artificial-intelligence/bei/projects/searchs/) · [Backtracking problems](artificial-intelligence/bei/projects/backtracking_algo/) · [Fuzzy logic notebook](artificial-intelligence/bei/projects/fuzzy.ipynb) |
-| Project work | [Multi-agent simulation](artificial-intelligence/bei/multi-agents/) · [N-gram notebook](artificial-intelligence/bei/Extra/statistical_approach/n_gram.ipynb) · [LaTeX book project](artificial-intelligence/bei/book/) |
+| Chapter 1 Introduction | [Open slides](https://docs.google.com/presentation/d/1hQyxTmCmSxYV_UXHmOwUzbtY6JaPDaFJsC8KfaZydGs/edit?usp=drivesdk) |
+| Foundation of Data science | [Open slides](https://docs.google.com/presentation/d/1-shFiF920_0Ng9XhQQ0Fn2fUMcfyfhfX2EYswy3b5MA/edit?usp=drivesdk) |
 
-The BEI reference collection includes *Artificial Intelligence: A Modern Approach*, *Artificial Intelligence* (Rich and Knight), *Pattern Recognition and Machine Learning*, and *Mathematics for Machine Learning*. The PDFs are in the local collection.
+[Open the live Python for Data Science slides folder](https://drive.google.com/drive/folders/1t6TQUD-xHBCsp6AQRN8hxqWMcbhn663h)
+
+[Chapter 1 notebook](python-for-data-science/begin/chapter%201/basic.ipynb) · [Practice script](python-for-data-science/begin/chapter%201/test.py) · [Environment example](python-for-data-science/environments%20in%20pythons/myprojects/)
 
 ## Web programming assessments
 
