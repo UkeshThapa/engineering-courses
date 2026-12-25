@@ -7,7 +7,6 @@ Teaching materials for engineering students at ACEM. Google Slides are the sourc
 | Artificial Intelligence (BCT & BEI) | [Course](artificial-intelligence/) | [Google Drive](https://drive.google.com/drive/folders/1OgcoCMTeZnvjsNEywJur4DBnnI0ZOoYT) |
 | Web Application Programming | [Course](web-application-programming/) | [Google Drive](https://drive.google.com/drive/folders/1bOklTTesB0vxrv-aSKqD09mJv8_mMP2i) |
 | Python for Data Science | [Course](python-for-data-science/) | [Google Drive](https://drive.google.com/drive/folders/1t6TQUD-xHBCsp6AQRN8hxqWMcbhn663h) |
-| Large Language Models | [Reading list](large-language-models/README.md) | — |
 
 > Google Drive access is controlled by the course owner. Sign in with your ACEM account or request access if a file is restricted. The linked live folders show files as they are added, renamed or removed; the individual links below open the original presentations.
 

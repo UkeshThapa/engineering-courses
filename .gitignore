@@ -12,7 +12,6 @@ node_modules/
 .env
 
 # Local textbooks and personal academic records
-/large-language-models/books/
 /artificial-intelligence/bei/reference_book/
 /artificial-intelligence/bei/projects/Self_Evaluation*
 /artificial-intelligence/bei/projects/new.ipynb
