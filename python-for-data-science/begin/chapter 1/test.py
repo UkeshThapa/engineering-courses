@@ -1,17 +1,22 @@
-
-'''
-By: uk 
+"""
+By: uk
 date: dec 22 2026
 Description:
 This is to teach student basic python
 
-'''
+"""
+
 ############ Escape squence
-print('I\'m ukesh',"adsadasdas",sep=".",end="", )
+print(
+    "I'm ukesh",
+    "adsadasdas",
+    sep=".",
+    end="",
+)
 
-############ print 
+############ print
 
-print('Test')
+print("Test")
 
 ############# variables
 
@@ -24,13 +29,13 @@ print('Test')
 ############### PEP for variables
 
 # Non-Pythonic (clunky / error-prone)
-MAX=100
+MAX = 100
 a = 5
 b = 9
 temp = a
 a = b
 b = temp
-single = 42,              
+single = (42,)
 
 
 # Beginner: Clean PEP 8 naming and spacing
@@ -52,18 +57,9 @@ _default_weight: float = 1.0
 
 
 # Beginner: Parenthesized multiline expression (no backslashes)
-total = (
-    100
-    + 20
-    + 5
-)
+total = 100 + 20 + 5
 
 # Mid: Chained comparison & short, readable conditional expression
 score = 82
 is_valid = 0 <= score <= 100
 parity = "even" if score % 2 == 0 else "odd"
-
-
-
-
-
